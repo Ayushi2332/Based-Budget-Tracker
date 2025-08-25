@@ -18,5 +18,15 @@ This project was built as part of the Valutics AI Specialist Round 2 assignment.
 
 ### 1. Clone or Download
 ```bash
-git clone https://github.com/yourusername/budget-tracker.git
+git clone https://github.com/Ayushi2332/Based-Budget-Tracker
 cd budget-tracker
+
+### 2. python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+
+### 3. budget-tracker
+│
+├── budget_tracker.py
+├── transactions.txt     # will be created automatically when you run
+├── README.md
+└── requirements.txt
